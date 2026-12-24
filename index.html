@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>DISJOINT — Turn Your Discord Server Into a Playable World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@600;700&family=Space+Grotesk:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://esm.sh/three@0.170.0",
+        "three/addons/": "https://esm.sh/three@0.170.0/examples/jsm/",
+        "postprocessing": "https://esm.sh/postprocessing@6.36.4?external=three",
+        "gsap": "https://esm.sh/gsap@3.12.5"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="canvas-container"></div>
+  <audio id="commercial-audio" loop playsinline preload="auto"></audio>
+
+  <!-- Apple/Discord Keynote-Grade Glassmorphic Kinetic Commercial Storyboard -->
+  <div id="commercial-stage" aria-live="polite">
+    <!-- BEAT 1: Opening Commercial Hook -->
+    <section id="beat-1" class="story-beat beat-bottom">
+      <div class="glass-card hero-hook-card">
+        <div class="discord-mini-sidebar">
+          <div class="sb-header">YOUR DISCORD SERVER</div>
+          <div class="sb-chan muted"># general</div>
+          <div class="sb-chan muted"># memes</div>
+          <div class="sb-chan active-voice">🔊 Hangout Lounge</div>
+          <div class="sb-launch-pill">▶ LAUNCH DISJOINT</div>
+        </div>
+        <div class="hook-copy">
+          <div class="badge-row">
+            <span class="pill pill-blurple">FREE DISCORD ACTIVITY</span>
+            <span class="pill pill-emerald">★★★★★ 5.0 ON TOP.GG</span>
+          </div>
+          <div class="eyebrow">TIRED OF FLAT, QUIET TEXT CHANNELS?</div>
+          <h2 class="headline">Turn your Discord server into a <span>playable world.</span></h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 2: Spatial Voice Hangout -->
+    <section id="beat-2" class="story-beat beat-top-left">
+      <div class="glass-card feature-card accent-emerald">
+        <div class="badge-row">
+          <span class="pill pill-emerald">01 • SPATIAL VOICE ACTIVITY</span>
+          <span class="pill pill-dark">🔊 PROXIMITY AUDIO</span>
+        </div>
+        <h2 class="headline-sm">Walk up. Talk. Vibe out.</h2>
+        <p class="lead">
+          Launch <strong>Disjoint</strong> straight inside any Discord voice channel. Drop in as a 2D/3D avatar and make huge communities feel personal again.
+        </p>
+      </div>
+    </section>
+
+    <!-- BEAT 3: Shove Physics & Mini-Games -->
+    <section id="beat-3" class="story-beat beat-top-right">
+      <div class="glass-card feature-card accent-amber">
+        <div class="badge-row">
+          <span class="pill pill-amber">02 • REAL-TIME PHYSICS</span>
+          <span class="pill pill-dark">⚡ LOW-LATENCY MULTIPLAYER</span>
+        </div>
+        <h2 class="headline-sm">Shove friends. Play games.</h2>
+        <p class="lead">
+          Bump and playfully <strong>shove friends across the room</strong>, kick soccer balls, hang in custom lounges, or build your own tilemaps.
+        </p>
+      </div>
+    </section>
+
+    <!-- BEAT 4: 100% Inside Discord / Zero Downloads -->
+    <section id="beat-4" class="story-beat beat-bottom">
+      <div class="glass-card steps-card">
+        <div class="steps-header">
+          <span class="pill pill-cyan">03 • DEEPLY DISCORD-NATIVE</span>
+          <h2 class="headline-sm">100% Inside Discord. Zero Downloads. 100% Free.</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step-item">
+            <span class="step-num n-blurple">1</span>
+            <div>
+              <div class="step-title">Add to Server</div>
+              <div class="step-sub">1-click install on Top.gg or as a User App</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-num n-emerald">2</span>
+            <div>
+              <div class="step-title">Launch in Voice</div>
+              <div class="step-sub">Uses existing Discord roles &amp; syncs to #general</div>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-num n-amber">3</span>
+            <div>
+              <div class="step-title">Customize &amp; Play</div>
+              <div class="step-sub">Custom 16-bit avatars, themed rooms &amp; maps</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT 5: Grand Finale Commercial CTA -->
+    <section id="beat-5" class="story-beat beat-finale">
+      <div class="glass-card finale-top">
+        <div class="disjoint-brand-mark">
+          <span class="dm-left"></span><span class="dm-right"></span>
+        </div>
+        <div class="finale-text">
+          <div class="eyebrow">DISJOINT • OFFICIAL DISCORD ACTIVITY • ★★★★★ 5.0</div>
+          <h2 class="headline">Stop scrolling channels. <span>Start living in them.</span></h2>
+        </div>
+      </div>
+      <a href="https://top.gg/bot/1451100464522461215" target="_blank" rel="noopener noreferrer" class="finale-cta-btn">
+        <span>ADD DISJOINT TO DISCORD — FREE</span>
+        <span class="cta-url">TOP.GG/BOT/1451100464522461215 ↗</span>
+      </a>
+    </section>
+  </div>
+
+  <!-- Sleek Studio Launch Overlay (Live 3D Mirror Ocean renders behind it!) -->
+  <div id="launch-overlay">
+    <div class="launch-frame">
+      <div class="launch-top-row">
+        <div class="disjoint-brand-mark large">
+          <span class="dm-left"></span><span class="dm-right"></span>
+        </div>
+        <div class="launch-badge">FREE DISCORD ACTIVITY • ★★★★★ 5.0 ON TOP.GG</div>
+      </div>
+      <h1 class="launch-title">Dis<span>joint</span></h1>
+      <p class="launch-subtitle">
+        Turn your Discord server into a <strong>playable spatial world</strong>.<br />
+        Walk up to talk • Playful shove physics • Custom avatars • Live #general sync
+      </p>
+      <button id="btn-launch" class="btn-primary">
+        <span class="btn-text">▶ WATCH COMMERCIAL WITH UPBEAT SOUND</span>
+      </button>
+      <div class="launch-actions-sub">
+        <button id="btn-launch-silent" class="btn-secondary">Watch silently</button>
+        <span class="dot-sep">•</span>
+        <a href="https://top.gg/bot/1451100464522461215" target="_blank" rel="noopener noreferrer" class="launch-link">
+          top.gg/bot/1451100464522461215 ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Auto-hiding Director / Playback HUD -->
+  <div id="hud-controls" class="hud-hidden">
+    <div class="hud-top-bar">
+      <div class="hud-brand">
+        <span class="pulse-dot"></span>
+        <span class="brand-name">DISJOINT</span>
+        <span class="brand-sep">//</span>
+        <a href="https://top.gg/bot/1451100464522461215" target="_blank" rel="noopener noreferrer" class="brand-url">
+          top.gg/bot/1451100464522461215
+        </a>
+      </div>
+      <div class="hud-stats">
+        <span id="phase-label">ACT 1 // YOUR DISCORD SERVER — REIMAGINED</span>
+        <span class="stat-sep">|</span>
+        <span id="fps-label">60 FPS</span>
+        <span class="stat-sep">|</span>
+        <span id="audio-meter">
+          <i></i><i></i><i></i><i></i><i></i>
+        </span>
+      </div>
+    </div>
+
+    <div class="hud-bottom-bar">
+      <div class="timeline-wrap">
+        <div class="phase-markers">
+          <span style="left: 0%">HOOK</span>
+          <span style="left: 21%">VOICE WORLD</span>
+          <span style="left: 41%">SHOVE ARENA</span>
+          <span style="left: 59%">DISCORD NATIVE</span>
+          <span style="left: 76%">ADD FREE CTA</span>
+        </div>
+        <input id="timeline-scrubber" type="range" min="0" max="1000" value="0" aria-label="Loop timeline" />
+        <div class="timeline-fill" id="timeline-fill"></div>
+      </div>
+
+      <div class="controls-row">
+        <div class="controls-left">
+          <button id="btn-play" class="ctrl-btn" title="Play / Pause (Space)">❚❚ PAUSE</button>
+          <button id="btn-audio" class="ctrl-btn" title="Toggle Upbeat Soundtrack (M)">♪ SOUND: OFF</button>
+          <span id="time-display" class="time-code">00.00s / 30.00s</span>
+        </div>
+        <div class="controls-right">
+          <button id="btn-quality" class="ctrl-btn" title="Graphics Quality">FX: ULTRA</button>
+          <button id="btn-record" class="ctrl-btn" title="Record 30s Commercial (WebM)">● REC</button>
+          <button id="btn-fullscreen" class="ctrl-btn" title="Fullscreen (F)">⛶ FULL</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="error-banner" class="hidden"></div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
